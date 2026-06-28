@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+@font-face {
+    font-family: "theme1";
+    src: url("../Fonts/Bitcount_Grid_Double/BitcountGridDouble-VariableFont_CRSV\,ELSH\,ELXP\,slnt\,wght.ttf") format(opentype);
+}
+@font-face {
+    font-family: "theme2";
+    src: url("../Fonts/Sriracha/Sriracha-Regular.ttf") format(opentype);
+}
+@font-face {
+    font-family: "fonthand1";
+    src: url("../Fonts/Great_Vibes/GreatVibes-Regular.ttf") format(opentype);
+}
+@font-face {
+    font-family: "fonthand2";
+    src: url("../Fonts/Parisienne/Parisienne-Regular.ttf") format(opentype);
+}
+@font-face {
+    font-family: "fonthand3";
+    src: url("../Fonts/Caveat/Caveat-VariableFont_wght.ttf");
+}
+::-webkit-scrollbar{
+    width: 0px;
+    height: 0px;
+}

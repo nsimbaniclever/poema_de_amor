@@ -1,0 +1,304 @@
+/* RESET E ESTILOS BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'fonthand3', 'fonthand2', 'fonthand1', cursive, sans-serif; 
+    background-color: #0e0b14;
+    color: #fae8e0;
+    line-height: 1.8;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+
+/* =================================== */
+/* SEÇÕES PRINCIPAIS - IMAGEM DE FUNDO */
+/* =================================== */
+
+#imagem1 {
+    background: linear-gradient(rgba(14, 11, 20, 0.871), rgba(14, 11, 20, 0.8)), 
+                url('../Images/img004.png');
+    padding: 40px 25px;
+    border-radius: 30px 10px 30px 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 20px 30px -10px rgba(0,0,0,0.7);
+    border: 1px solid rgba(230, 200, 180, 0.3);
+}
+
+#imagem2 {
+    background: linear-gradient(rgba(30, 20, 35, 0.8), rgba(30, 20, 35, 0.9)),
+                url('../Images/img005.png');
+    padding: 40px 25px;
+    border-radius: 10px 30px 10px 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 20px 30px -10px rgba(0,0,0,0.7);
+    border: 1px solid rgba(220, 180, 140, 0.3);
+}
+
+#imagem3 {
+    background: linear-gradient(rgba(18, 16, 26, 0.8), rgba(18, 16, 26, 0.9)),
+                url('../Images/img004.png');
+    padding: 40px 25px;
+    border-radius: 30px 30px 10px 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 20px 30px -10px rgba(0,0,0,0.7);
+    border: 1px solid rgba(200, 170, 150, 0.3);
+}
+
+/* =================================== */
+/* ESTILO DOS POEMAS - BACKGROUND IMAGE */
+/* =================================== */
+
+.estrofe {
+    border-left: 5px solid #dbb68c;
+    background-image: linear-gradient(rgba(80, 64, 102, 0.767), rgba(80, 64, 102, 0.767)), url('../Images/img001.jpg');
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    border-left: 5px solid #f13ea0ac;
+    color: #fff9f2;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.estrofe:hover {
+    background: radial-gradient(circle at 10% 20%, rgba(255, 240, 220, 0.05) 0%, transparent 70%);
+    border-radius: 20px;
+}
+
+#foto1 {
+    background-image: linear-gradient(rgba(80, 64, 102, 0.767), rgba(80, 64, 102, 0.767)), url('../Images/img001.jpg');
+    background-position: top center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#foto1:hover {
+    background-image: linear-gradient(rgba(80, 64, 102, 0.767), rgba(80, 64, 102, 0.767)), url('../Images/img002.jpg');
+    background-position: top center;
+    background-size: cover;
+}
+
+#foto2 {
+    background-image: linear-gradient(rgba(80, 64, 102, 0.767), rgba(80, 64, 102, 0.767)), url('../Images/img003.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#foto2:hover {
+    background-image: linear-gradient(rgba(80, 64, 102, 0.767), rgba(80, 64, 102, 0.767)), url('../Images/img004.jpg');
+    background-position: top top;
+    background-size: cover;
+}
+
+/* ESPAÇAMENTO ENTRE VERSOS */
+br {
+    content: "";
+    display: block;
+    margin: 8px 0;
+}
+
+/* EFEITO DE VELUDO NAS BORDAS */
+section {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 25px 35px -8px rgba(240, 48, 201, 0.4);
+    border-color: rgba(241, 58, 150, 0.6);
+}
+
+/* =================================== */
+/* TABLET (601px - 1024px) */
+/* IMAGEM À ESQUERDA (DEFAULT) */
+/* =================================== */
+
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+    body {
+        padding: 25px;
+    }
+
+    #imagem1, #imagem2, #imagem3 {
+        padding: 45px 35px;
+        background-position: center left;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    #foto1, #foto2 {
+        background-position: center left;
+        padding: 20px 25px;
+        font-size: 1.4rem;
+    }
+
+    .estrofe {
+        font-size: 1.4rem;
+        padding: 20px 25px;
+        background-position: center left;
+    }
+}
+
+/* =================================== */
+/* DESKTOP (1025px PARA CIMA) */
+/* IMAGEM À DIREITA */
+/* =================================== */
+
+@media screen and (min-width: 1025px) {
+    body {
+        padding: 35px 45px;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    /* SEÇÕES PRINCIPAIS - BACKGROUND À DIREITA */
+    #imagem1 {
+        background: linear-gradient(to right, rgba(14, 11, 20, 0.95) 0%, rgba(14, 11, 20, 0.9) 50%, rgba(14, 11, 20, 0.7) 100%), 
+                    url('../Images/img004.png');
+        background-position: center right;
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding: 50px 45px;
+    }
+
+    #imagem2 {
+        background: linear-gradient(to right, rgba(30, 20, 35, 0.95) 0%, rgba(30, 20, 35, 0.9) 50%, rgba(30, 20, 35, 0.7) 100%),
+                    url('../Images/img005.png');
+        background-position: center right;
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding: 50px 45px;
+    }
+
+    #imagem3 {
+        background: linear-gradient(to right, rgba(18, 16, 26, 0.95) 0%, rgba(18, 16, 26, 0.9) 50%, rgba(18, 16, 26, 0.7) 100%),
+                    url('../Images/img004.png');
+        background-position: center right;
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding: 50px 45px;
+    }
+
+    /* ESTROFES - BACKGROUND À DIREITA */
+    .estrofe {
+        background-image: linear-gradient(to right, rgba(80, 64, 102, 0.85) 0%, rgba(80, 64, 102, 0.8) 60%, rgba(80, 64, 102, 0.6) 100%), 
+                        url('../Images/img001.jpg');
+        background-position: center right;
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding: 25px 30px;
+        font-size: 1.5rem;
+        max-width: 80%;
+        margin-left: 0;
+        margin-right: auto;
+    }
+
+    /* FOTO1 - BACKGROUND À DIREITA */
+    #foto1 {
+        background-image: linear-gradient(to right, rgba(80, 64, 102, 0.85) 0%, rgba(80, 64, 102, 0.8) 60%, rgba(80, 64, 102, 0.6) 100%), 
+                        url('../Images/img001.jpg');
+        background-position: center right;
+        background-size: cover;
+        background-repeat: no-repeat;
+        max-width: 80%;
+    }
+
+    #foto1:hover {
+        background-image: linear-gradient(to right, rgba(80, 64, 102, 0.85) 0%, rgba(80, 64, 102, 0.8) 60%, rgba(80, 64, 102, 0.6) 100%), 
+                        url('../Images/img002.jpg');
+        background-position: center right;
+    }
+
+    /* FOTO2 - BACKGROUND À DIREITA */
+    #foto2 {
+        background-image: linear-gradient(to right, rgba(80, 64, 102, 0.85) 0%, rgba(80, 64, 102, 0.8) 60%, rgba(80, 64, 102, 0.6) 100%), 
+                        url('../Images/img003.jpg');
+        background-position: center right;
+        background-size: cover;
+        background-repeat: no-repeat;
+        max-width: 80%;
+    }
+
+    #foto2:hover {
+        background-image: linear-gradient(to right, rgba(80, 64, 102, 0.85) 0%, rgba(80, 64, 102, 0.8) 60%, rgba(80, 64, 102, 0.6) 100%), 
+                        url('../Images/img004.jpg');
+        background-position: center right;
+    }
+
+    /* AJUSTE PARA ESTROFES DENTRO DAS SEÇÕES */
+    #imagem1 .estrofe,
+    #imagem2 .estrofe,
+    #imagem3 .estrofe {
+        max-width: 70%;
+        margin-left: 0;
+        margin-right: auto;
+    }
+
+    /* ÚLTIMA ESTROFE COM DESTAQUE */
+    .estrofe:last-child {
+        max-width: 75%;
+    }
+}
+
+/* =================================== */
+/* DESKTOP GRANDE (1400px+) */
+/* =================================== */
+
+@media screen and (min-width: 1400px) {
+    body {
+        padding: 45px 60px;
+        max-width: 1600px;
+    }
+
+    .estrofe,
+    #foto1, 
+    #foto2,
+    #imagem1 .estrofe,
+    #imagem2 .estrofe,
+    #imagem3 .estrofe {
+        max-width: 65%;
+        font-size: 1.6rem;
+        padding: 30px 35px;
+    }
+}
+
+/* =================================== */
+/* ORIENTAÇÃO PAISAGEM EM TABLET */
+/* =================================== */
+
+@media screen and (min-width: 801px) and (max-width: 1024px) and (orientation: landscape) {
+    .estrofe,
+    #foto1,
+    #foto2 {
+        max-width: 75%;
+    }
+}
+
+/* =================================== */
+/* PALETA DE CORES */
+/* =================================== */
+:root {
+    --roxo-profundo: #0e0b14;
+    --roxo-escuro: #0a0710;
+    --borda-pêssego: #e8c1a0;
+    --borda-rosa: #dbb68c;
+    --texto-claro: #fae8e0;
+    --texto-branco: #fff9f2;
+    --hover-rosa: rgba(241, 62, 160, 0.6);
+    --hover-dourado: rgba(230, 190, 150, 0.4);
+}
